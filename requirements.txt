@@ -1,0 +1,11 @@
+# 2025-10-27 - Vocab Boost 서버 - 라이브러리 v1.1
+# (v1.1: 인증 기능 추가)
+fastapi
+uvicorn[standard]
+sqlalchemy
+aiosqlite
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+fastapi-login
+email-validator
